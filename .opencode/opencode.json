@@ -1,0 +1,10 @@
+{
+  "permission": {
+    "read": {
+      "/Users/phamhungdung/Code/Flutter/project/goldrush/.opencode/get-shit-done/*": "allow"
+    },
+    "external_directory": {
+      "/Users/phamhungdung/Code/Flutter/project/goldrush/.opencode/get-shit-done/*": "allow"
+    }
+  }
+}
